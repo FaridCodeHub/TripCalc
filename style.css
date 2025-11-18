@@ -1,0 +1,124 @@
+/* 🌈 Background setup */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #0078d7, #00b8a9);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.wrapper{
+    display: flex;
+    gap: 20px;
+    align-items: start;
+}
+/* 🧭 Center card */
+.card, .map_card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 30px 40px;
+    width: 450px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    animation: fadeIn 0.8s ease;
+}
+
+.card h1{
+    font-size: xx-large;
+}
+/* Map*/
+#map{
+    height: 560px;
+    border-radius: 10px;
+}
+.map_bg{
+    background: #ffffff;
+    border: 15px solid #ffffff;
+
+}
+/* ✨ Heading */
+h1 {
+    margin-bottom: 5px;
+    color: #0078d7;
+    font-weight: 700;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* 🧾 Input styling */
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    margin-top: 5px;
+    transition: all 0.2s;
+}
+
+input:focus {
+    border-color: #0078d7;
+    box-shadow: 0 0 5px rgba(0, 120, 215, 0.3);
+    outline: none;
+}
+
+/* 🚀 Button */
+button {
+    width: 100%;
+    background: #0078d7;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    background: #005fa3;
+    transform: translateY(-2px);
+}
+
+/* 📦 Output */
+.output-box {
+    background: #f9fafc;
+    border-radius: 12px;
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #e3e3e3;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.output-box p {
+    margin: 5px 0;
+    color: #333;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+/* 🔄 Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.7); }
+    to { opacity: 1; transform: scale(1); }
+}
